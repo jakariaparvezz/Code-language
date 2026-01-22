@@ -1,0 +1,14 @@
+D:\Code language\C#\loops\bin\Debug\net9.0\loops.exe
+D:\Code language\C#\loops\bin\Debug\net9.0\loops.deps.json
+D:\Code language\C#\loops\bin\Debug\net9.0\loops.runtimeconfig.json
+D:\Code language\C#\loops\bin\Debug\net9.0\loops.dll
+D:\Code language\C#\loops\bin\Debug\net9.0\loops.pdb
+D:\Code language\C#\loops\obj\Debug\net9.0\loops.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code language\C#\loops\obj\Debug\net9.0\loops.AssemblyInfoInputs.cache
+D:\Code language\C#\loops\obj\Debug\net9.0\loops.AssemblyInfo.cs
+D:\Code language\C#\loops\obj\Debug\net9.0\loops.csproj.CoreCompileInputs.cache
+D:\Code language\C#\loops\obj\Debug\net9.0\loops.dll
+D:\Code language\C#\loops\obj\Debug\net9.0\refint\loops.dll
+D:\Code language\C#\loops\obj\Debug\net9.0\loops.pdb
+D:\Code language\C#\loops\obj\Debug\net9.0\loops.genruntimeconfig.cache
+D:\Code language\C#\loops\obj\Debug\net9.0\ref\loops.dll

@@ -1,0 +1,14 @@
+D:\Code language\C#\methodeF\bin\Debug\net9.0\methodeF.exe
+D:\Code language\C#\methodeF\bin\Debug\net9.0\methodeF.deps.json
+D:\Code language\C#\methodeF\bin\Debug\net9.0\methodeF.runtimeconfig.json
+D:\Code language\C#\methodeF\bin\Debug\net9.0\methodeF.dll
+D:\Code language\C#\methodeF\bin\Debug\net9.0\methodeF.pdb
+D:\Code language\C#\methodeF\obj\Debug\net9.0\methodeF.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code language\C#\methodeF\obj\Debug\net9.0\methodeF.AssemblyInfoInputs.cache
+D:\Code language\C#\methodeF\obj\Debug\net9.0\methodeF.AssemblyInfo.cs
+D:\Code language\C#\methodeF\obj\Debug\net9.0\methodeF.csproj.CoreCompileInputs.cache
+D:\Code language\C#\methodeF\obj\Debug\net9.0\methodeF.dll
+D:\Code language\C#\methodeF\obj\Debug\net9.0\refint\methodeF.dll
+D:\Code language\C#\methodeF\obj\Debug\net9.0\methodeF.pdb
+D:\Code language\C#\methodeF\obj\Debug\net9.0\methodeF.genruntimeconfig.cache
+D:\Code language\C#\methodeF\obj\Debug\net9.0\ref\methodeF.dll

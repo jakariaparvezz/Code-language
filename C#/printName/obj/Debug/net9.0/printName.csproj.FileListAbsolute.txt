@@ -1,0 +1,14 @@
+D:\Code language\C#\printName\bin\Debug\net9.0\printName.exe
+D:\Code language\C#\printName\bin\Debug\net9.0\printName.deps.json
+D:\Code language\C#\printName\bin\Debug\net9.0\printName.runtimeconfig.json
+D:\Code language\C#\printName\bin\Debug\net9.0\printName.dll
+D:\Code language\C#\printName\bin\Debug\net9.0\printName.pdb
+D:\Code language\C#\printName\obj\Debug\net9.0\printName.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code language\C#\printName\obj\Debug\net9.0\printName.AssemblyInfoInputs.cache
+D:\Code language\C#\printName\obj\Debug\net9.0\printName.AssemblyInfo.cs
+D:\Code language\C#\printName\obj\Debug\net9.0\printName.csproj.CoreCompileInputs.cache
+D:\Code language\C#\printName\obj\Debug\net9.0\printName.dll
+D:\Code language\C#\printName\obj\Debug\net9.0\refint\printName.dll
+D:\Code language\C#\printName\obj\Debug\net9.0\printName.pdb
+D:\Code language\C#\printName\obj\Debug\net9.0\printName.genruntimeconfig.cache
+D:\Code language\C#\printName\obj\Debug\net9.0\ref\printName.dll

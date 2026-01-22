@@ -1,0 +1,14 @@
+D:\Code language\C#\Assignment7\bin\Debug\net9.0\Assignment7.exe
+D:\Code language\C#\Assignment7\bin\Debug\net9.0\Assignment7.deps.json
+D:\Code language\C#\Assignment7\bin\Debug\net9.0\Assignment7.runtimeconfig.json
+D:\Code language\C#\Assignment7\bin\Debug\net9.0\Assignment7.dll
+D:\Code language\C#\Assignment7\bin\Debug\net9.0\Assignment7.pdb
+D:\Code language\C#\Assignment7\obj\Debug\net9.0\Assignment7.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code language\C#\Assignment7\obj\Debug\net9.0\Assignment7.AssemblyInfoInputs.cache
+D:\Code language\C#\Assignment7\obj\Debug\net9.0\Assignment7.AssemblyInfo.cs
+D:\Code language\C#\Assignment7\obj\Debug\net9.0\Assignment7.csproj.CoreCompileInputs.cache
+D:\Code language\C#\Assignment7\obj\Debug\net9.0\Assignment7.dll
+D:\Code language\C#\Assignment7\obj\Debug\net9.0\refint\Assignment7.dll
+D:\Code language\C#\Assignment7\obj\Debug\net9.0\Assignment7.pdb
+D:\Code language\C#\Assignment7\obj\Debug\net9.0\Assignment7.genruntimeconfig.cache
+D:\Code language\C#\Assignment7\obj\Debug\net9.0\ref\Assignment7.dll

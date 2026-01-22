@@ -1,0 +1,14 @@
+D:\Code language\C#\abstractF\bin\Debug\net9.0\abstractF.exe
+D:\Code language\C#\abstractF\bin\Debug\net9.0\abstractF.deps.json
+D:\Code language\C#\abstractF\bin\Debug\net9.0\abstractF.runtimeconfig.json
+D:\Code language\C#\abstractF\bin\Debug\net9.0\abstractF.dll
+D:\Code language\C#\abstractF\bin\Debug\net9.0\abstractF.pdb
+D:\Code language\C#\abstractF\obj\Debug\net9.0\abstractF.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code language\C#\abstractF\obj\Debug\net9.0\abstractF.AssemblyInfoInputs.cache
+D:\Code language\C#\abstractF\obj\Debug\net9.0\abstractF.AssemblyInfo.cs
+D:\Code language\C#\abstractF\obj\Debug\net9.0\abstractF.csproj.CoreCompileInputs.cache
+D:\Code language\C#\abstractF\obj\Debug\net9.0\abstractF.dll
+D:\Code language\C#\abstractF\obj\Debug\net9.0\refint\abstractF.dll
+D:\Code language\C#\abstractF\obj\Debug\net9.0\abstractF.pdb
+D:\Code language\C#\abstractF\obj\Debug\net9.0\abstractF.genruntimeconfig.cache
+D:\Code language\C#\abstractF\obj\Debug\net9.0\ref\abstractF.dll

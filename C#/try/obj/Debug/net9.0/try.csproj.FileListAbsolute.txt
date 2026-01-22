@@ -1,0 +1,14 @@
+D:\Code language\C#\try\bin\Debug\net9.0\try.exe
+D:\Code language\C#\try\bin\Debug\net9.0\try.deps.json
+D:\Code language\C#\try\bin\Debug\net9.0\try.runtimeconfig.json
+D:\Code language\C#\try\bin\Debug\net9.0\try.dll
+D:\Code language\C#\try\bin\Debug\net9.0\try.pdb
+D:\Code language\C#\try\obj\Debug\net9.0\try.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code language\C#\try\obj\Debug\net9.0\try.AssemblyInfoInputs.cache
+D:\Code language\C#\try\obj\Debug\net9.0\try.AssemblyInfo.cs
+D:\Code language\C#\try\obj\Debug\net9.0\try.csproj.CoreCompileInputs.cache
+D:\Code language\C#\try\obj\Debug\net9.0\try.dll
+D:\Code language\C#\try\obj\Debug\net9.0\refint\try.dll
+D:\Code language\C#\try\obj\Debug\net9.0\try.pdb
+D:\Code language\C#\try\obj\Debug\net9.0\try.genruntimeconfig.cache
+D:\Code language\C#\try\obj\Debug\net9.0\ref\try.dll
